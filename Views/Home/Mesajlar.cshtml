@@ -1,0 +1,65 @@
+﻿@using KAFEREZERVASYON.Models
+@using KAFEREZERVASYON.Models.Siniflar;
+@using KAFEREZERVASYON.Models.Siniflar.Siniflar;
+
+
+
+@{
+    ViewBag.Title = "AdminAnaSayfa";
+    Layout = "~/Views/Shared/_Layout.cshtml";
+}
+
+<h2 class="d-flex justify-content-center align-items-center" style="font-size: 50px; font-family: 'Times New Roman'; font-style: italic; color: #000 ">MESAJLAR</h2>
+<div class="iletisimtable">
+    <table class="table">
+        <thead class="thead-dark">
+            <tr>
+                <th scope="col">ID</th>
+                <th scope="col">Adı</th>
+                <th scope="col">Soyadı</th>
+                <th scope="col">Email</th>
+                <th scope="col">Konu</th>
+                <th scope="col">Mesaj</th>
+
+                <th>Sil</th>
+               
+            </tr>
+        </thead>
+        <tbody>
+            @if (Model != null && Model.İletisims != null)
+            {
+
+                @foreach (İletisim x in Model.İletisims)
+                {
+                    <tr>
+
+
+                        <td>@x.ID</td>
+                        <td>@x.iletisimad</td>
+                        <td>@x.iletisimsoyad</td>
+                        <td>@x.iletisimemail</td>
+                        <td>@x.iletisimkonu</td>
+                        <td style="display:block; width:400px !important; overflow-x:scroll; ">@x.iletisimmesaj</td>
+
+                        <td>
+                            <form action="iletisimsil" method="post" class="btn btn-danger">
+                                <input type="hidden" name="iletisimid" value="@x.ID">
+                                <button class="btn btn-danger" type="submit">Sil</button>
+                            </form>
+                        </td>
+                       
+
+                    </tr>
+                }
+            }
+        </tbody>
+    </table>
+    <hr />
+</div>
+
+<script>
+    if (window.history.replaceState) { 
+        window.history.replaceState(null, null, "mesajlar");
+    }
+
+</script>

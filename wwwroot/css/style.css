@@ -1,0 +1,383 @@
+﻿body {
+    margin: 0;
+    padding: 0;
+    font-family: Arial, sans-serif;
+/*    overflow-x: hidden !important;
+    overflow-y: hidden !important;*/
+}
+
+.anasayfa-panel {
+    background: url('../../images/wp10498870-bengali-food-wallpapers.jpg');
+    height: 100vh;
+    background-size: cover;
+    background-repeat: no-repeat;
+    transition: transform 0.9s;
+}
+    .anasayfa-panel:hover {
+        transform: scale(1.05); 
+    }
+#navbarborder {
+    background-color: #2D4356 !important;
+    border-color: #2D4356 !important;
+}
+
+#navbarpushmenu {
+    color: white !important;
+}
+
+.iconlar {
+    margin-left: 25px !important;
+    margin-top: 50px !important;
+    flex-direction: column !important;
+    margin: auto;
+}
+
+.konumicon {
+    float: left !important;
+    width: 70px;
+    height: 70px;
+    transition: width 2s, height 2s, transform 2s;
+ 
+}
+
+.konumicon:hover {
+        width: 70px;
+        height: 70px;
+        transform: rotate(360deg);
+    }
+
+.konumyazi {
+    margin-top: 15px !important;
+    width: 300px !important;
+    overflow: hidden !important;
+    font-size: small;
+}
+
+.telefonicon {
+    float: left !important;
+    width: 70px;
+    height: 70px;
+    transition: width 2s, height 2s, transform 2s;
+}
+.telefonicon:hover {
+    width: 70px;
+    height: 70px;
+    transform: rotate(360deg);
+}
+.telefonyazi {
+    margin-top: 23px !important;
+    font-size: small;
+}
+
+.emailicon {
+    float: left !important;
+    width: 70px;
+    height: 70px;
+    transition: width 2s, height 2s, transform 2s;
+}
+.emailicon:hover {
+    width: 70px;
+    height: 70px;
+    transform: rotate(360deg);
+}
+
+.emailyazi {
+    margin-top: 23px !important;
+    font-size: small;
+}
+
+.socialmedia-panel {
+   /* background-color: #F6F4EB;*/
+    /* background-color: #e6e6e6;*/
+    height: 100vh;
+    background-size: cover;
+    background-repeat: no-repeat;
+    float: left;
+}
+
+.socialmedia {
+    margin-top: 140px !important;
+    text-align: center;
+}
+
+.iletisim-panel {
+   /* background-color: #A76F6F !important;*/
+    /*background-color: #0C4060 !important;*/
+    height: 100vh;
+    background-size: cover;
+    background-repeat: no-repeat;
+    float: left;
+}
+
+.iletisim-baslik {
+    font-family: 'Times New Roman';
+    font-style: italic;
+    color: black !important;
+}
+#gönderbtn {
+    background-color: #497059;
+    top: 150px !important;
+}
+
+    #gönderbtn:hover {
+        background-color: #2D4356;
+    }
+
+.contactus {
+    height: 100vh !important;
+    width: 100% !important;
+    background-size: cover !important;
+    background-repeat: no-repeat !important;
+    background-image: url('../images/alexander-andrews-JYGnB9gTCls-unsplash (1).jpg') !important;
+    animation: contact 6s infinite;
+}
+@keyframes contact {
+    0% {
+        /* İlk durum */
+        background-position: 0% 0%;
+    }
+    100% {
+        /* Son durum */
+        background-position: 60% 60%;
+    }
+}
+
+
+.hakkimizda-panel {
+    background-color: #E1DFD9;
+    width: 100% !important;
+    height: 100vh !important;
+    animation: hakkimizdaanimasyon 8s infinite;
+}
+@keyframes hakkimizdaanimasyon {
+    0% {
+        /* İlk durum */
+        background-position: 0 0;
+    }
+
+    50% {
+        /* Orta durum */
+        background-color: #A76F6F /* Değişecek özellikler */
+    }
+
+    100% {
+        /* Son durum */
+        background-position: 100% 100%;
+    }
+}
+.hakkimizdabaslik {
+    font-size: 50px;
+    font-family: 'Times New Roman';
+    font-style: italic;
+    color: #02283F;
+}
+
+
+.hakkimizdabolumu {
+    margin-left: 20px;
+}
+
+.hakkimizdaresim {
+    float: right !important;
+    margin-top: 80px;
+    padding-bottom: inherit !important;
+}
+
+ .hakkimizdayazi {
+        margin-bottom: 90px !important;
+        overflow: hidden !important;
+        font-size: medium;
+    }
+
+    .footeryazisi {
+        font-size: 20px;
+        font-family: 'Times New Roman';
+        font-style: italic;
+        color: #02283F;
+        margin-right: 10px !important;
+    }
+
+.hizmet-panel {
+    height: 100vh;
+    background-size: 100% 100%;
+    background-repeat: no-repeat;
+    background-image: url('/images/drew-coffman-jUOaONoXJQk-unsplash.jpg');
+}
+
+    .hizmet-card {
+        height: 100% !important;
+        width: 35% !important;
+        border-radius: 5px;
+        backdrop-filter: blur(5px);
+        box-shadow: rgba(255, 255, 255, 0.25) 0px 6px 12px -2px, rgba(255, 255, 255, 0.3) 0px 3px 7px -3px;
+        color: white;
+        margin-left: 150px !important;
+    }
+
+    .hizmetlerimizbaslik {
+        color: #EBE4D1;
+        position: center !important;
+        font-family: 'Lobster', sans-serif !important;
+        font-style: italic;
+        margin-bottom: 10px;
+    }
+
+    .rezervasyon-baslik {
+        font-family: 'Times New Roman';
+        font-style: italic;
+        color: #E1DFD9;
+        align-items: center !important;
+    }
+
+.reservasion-panel {
+    background-image: url('../images/Rezervasyonarkaplan.jpg');
+    background-size: cover;
+    height: 100vh;
+    background-repeat: no-repeat;
+    transition: transform 0.9s;
+}
+.reservasion-panel:hover {
+    transform: scale(1.05);
+}
+.reservasion-card {
+    background-color: black !important;
+    /*background-color: black !important;*/
+    border-radius: 5px !important;
+    min-height: 103vh !important;
+    width: 50% !important;
+}
+.fincanresmi{
+    position:absolute!important;
+    left:-60px!important;
+}
+.fincanresmi2 {
+    position: absolute !important;
+    right: -60px !important;
+    transform:scaleX(-1)!important;
+}
+#rezervasyonbtn {
+    border: 2px solid white;
+    padding: 10px 20px;
+    background-color: transparent;
+    border-color: #2D4356;
+    transition: background-color 0.3s, color 0.3s, transform 0.3s;
+    /*border-color: #02283F !important;*/
+}
+    #rezervasyonbtn:hover {
+        background-color: #2D4356;
+        color: white;
+        transform: scale(1.1); /* Mouse üzerine gelindiğinde butonun boyutunu büyütün */
+        cursor: pointer;
+    }
+
+#multipleSelect {
+    max-width: 100%;
+    width: 350px;
+}
+
+::-webkit-input-placeholder {
+    color: black !important;
+    opacity: 8 !important;
+}
+
+.admin-panel {
+    background-color: #02283F;
+    height: 100vh;
+    background-size: cover;
+    background-repeat: no-repeat;
+}
+
+.admin-card {
+    position: absolute !important;
+    left: 360px !important;
+    background-color: #0D0C22 !important;
+    height: 60% !important;
+    width: 35% !important;
+}
+
+
+.girisyapbtn {
+    position: absolute !important;
+    top: 250px !important;
+}
+
+.admingirisfoto {
+    position: absolute !important;
+    right: 80px !important;
+    top: 119px !important;
+    width: 430px !important;
+}
+
+.sifremiunuttum-panel {
+    background-color: #02283F;
+    height: 100vh;
+    background-size: cover;
+    background-repeat: no-repeat;
+}
+
+.sifremiunuttum-card {
+    background-color: #0D0C22 !important;
+    height: 80% !important;
+    width: 80% !important;
+}
+
+#sifremiunuttumbtn {
+    position: absolute !important;
+    right: 100px;
+    top: 220px;
+}
+
+.gönderbtn {
+    position: absolute !important;
+    top: 290px;
+}
+
+.sifremiunuttumemail {
+    position: absolute !important;
+    top: 250px;
+}
+
+.sifremiunuttum-baslik {
+    position: absolute !important;
+    top: 50px;
+}
+
+.yenisifre-panel {
+    background-color: #02283F;
+    height: 100vh;
+    background-size: cover;
+    background-repeat: no-repeat;
+}
+
+.yenisifre-card {
+    background-color: #0D0C22 !important;
+    height: 80% !important;
+    width: 80% !important;
+}
+
+.yenissifre {
+    position: absolute !important;
+    top: 200px;
+}
+
+.yenissifretekrar {
+    position: absolute !important;
+    top: 250px;
+}
+
+.kaydetbtn {
+    position: absolute !important;
+    top: 300px;
+}
+
+.cikis-button {
+
+   position:absolute;
+   right:0;
+   top:70px;
+}
+
+#svg {
+   
+fill:white!important;
+}

@@ -1,0 +1,71 @@
+﻿@model KAFEREZERVASYON.Models.Siniflar.Rezervasyon
+
+@{
+    ViewData["Title"] = "Create";
+    Layout = "~/Views/Shared/_Layout.cshtml";
+}
+
+<h1>Create</h1>
+
+<h4>Rezervasyon</h4>
+<hr />
+<div class="row">
+    <div class="col-md-4">
+        <form asp-action="Create">
+            <div asp-validation-summary="ModelOnly" class="text-danger"></div>
+            <div class="form-group">
+                <label asp-for="MusteriAd" class="control-label"></label>
+                <input asp-for="MusteriAd" class="form-control" />
+                <span asp-validation-for="MusteriAd" class="text-danger"></span>
+            </div>
+            <div class="form-group">
+                <label asp-for="MusteriSoyad" class="control-label"></label>
+                <input asp-for="MusteriSoyad" class="form-control" />
+                <span asp-validation-for="MusteriSoyad" class="text-danger"></span>
+            </div>
+            <div class="form-group">
+                <label asp-for="MusteriEmail" class="control-label"></label>
+                <input asp-for="MusteriEmail" class="form-control" />
+                <span asp-validation-for="MusteriEmail" class="text-danger"></span>
+            </div>
+            <div class="form-group">
+                <label asp-for="MusteriTelefon" class="control-label"></label>
+                <input asp-for="MusteriTelefon" class="form-control" />
+                <span asp-validation-for="MusteriTelefon" class="text-danger"></span>
+            </div>
+            <div class="form-group">
+                <label asp-for="RezervasyonTuru" class="control-label"></label>
+                <input asp-for="RezervasyonTuru" class="form-control" />
+                <span asp-validation-for="RezervasyonTuru" class="text-danger"></span>
+            </div>
+            <div class="form-group">
+                <label asp-for="EkTalep" class="control-label"></label>
+                <input asp-for="EkTalep" class="form-control" />
+                <span asp-validation-for="EkTalep" class="text-danger"></span>
+            </div>
+            <div class="form-group">
+                <label asp-for="kisiSayisi" class="control-label"></label>
+                <input asp-for="kisiSayisi" class="form-control" />
+                <span asp-validation-for="kisiSayisi" class="text-danger"></span>
+            </div>
+            <div class="form-group">
+                <label asp-for="Tarih" class="control-label"></label>
+                <input asp-for="Tarih" class="form-control" />
+                <span asp-validation-for="Tarih" class="text-danger"></span>
+            </div>
+            <div class="form-group">
+                <label asp-for="Saat" class="control-label"></label>
+                <input asp-for="Saat" class="form-control" />
+                <span asp-validation-for="Saat" class="text-danger"></span>
+            </div>
+            <div class="form-group">
+                <input type="submit" value="Create" class="btn btn-primary" />
+            </div>
+        </form>
+    </div>
+</div>
+
+<div>
+    <a asp-action="Index">Back to List</a>
+</div>
+

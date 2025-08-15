@@ -1,0 +1,64 @@
+﻿
+@{
+    ViewBag.Title = "İletisim";
+    Layout = "~/Views/Shared/_Layout.cshtml";
+}
+
+<div class="contactus">
+<div class="d-flex justify-content-center align-items-center w-50 socialmedia-panel ">
+    <div class="iconlar" style="display:flex">
+        <div>
+            <img class="konumicon mb-3 p-3" src="~/images/konumicon.png" />
+            <p class="konumyazi">Muallim Mahallesi, Deniz Caddesi Bilişim Vadisi  No:143/5 Kat:9 Kapı No:78, 41400 Gebze/Kocaeli</p>
+        </div>
+        <div>
+            <img class="telefonicon mb-3 p-3" src="~/images/telefonicon.png" />
+            <p class="telefonyazi">(0262) 648 70 70</p>
+        </div>
+        <div>
+            <img class="emailicon p-3" src="~/images/email.icon.png" />
+            <p class="emailyazi">bilgi@geobilgi.com</p>
+        </div>
+        <div class="socialmedia" style="padding-left:80px">
+            <a href="https://www.instagram.com/">
+                <img class="instagramicon p-3" src="~/images/instagramicon.png" />
+            </a>
+            <a href="https://www.facebook.com/">
+                <img class="facebookicon p-3" src="~/images/facebookicon.png" />
+            </a>
+            <a href="https://www.twitter.com/">
+                <img class="twittericon p-3" src="~/images/twittericon.png" />
+            </a>
+
+        </div>
+    </div>
+</div>
+
+<div class="d-flex justify-content-center align-items-center w-50 iletisim-panel  ">
+    @if (ViewBag.Result == 1)
+    {
+        <div class="alert alert-info" role="alert">
+            İletişim formu başarıyla gönderilmiştir.
+        </div>
+    }
+    @if (ViewBag.Result == 2 || ViewBag.Result == 3
+    || ViewBag.Result == 4 || ViewBag.Result == 5 || ViewBag.Result == 6
+    || ViewBag.Result == 7 || ViewBag.Result == 8 || ViewBag.Result == 9
+    )
+    {
+        <div class="alert alert-danger" role="alert">
+            İletişim formu gönderimi başarısız.
+        </div>
+    }
+    <form action="iletisimveri" method="post"class="form-group d-flex flex-column justify-content-center align-items-center">
+        <h1 class="iletisim-baslik mb-5">Bizimle İletişime Geçin</h1>
+        <input class="form-control form-control-sm w-50 mb-3 mt-1 " type="text" name="isim" placeholder="İsim" />
+        <input class="form-control form-control-sm w-50 mb-3" type="text" name="soyisim" placeholder="Soyisim" />
+        <input class="form-control form-control-sm w-50 mb-3" type="text" name="email" placeholder="Email" />
+        <input class="form-control form-control-sm w-50 mb-3" type="text" name="konu" placeholder="Konu" />
+        <textarea id="mesaj" name="mesaj" class="form-textarea mb-3" rows="3" cols="25" style="resize:none; overflow:hidden;" required placeholder="Mesajınız :"></textarea>
+        <input id="gönderbtn" type="submit" class="btn btn-success mt-2 mb-5" style="color:white;border-radius:10px;border-color:black" />
+       @* <a id="gönderbtn" href="#" class="btn btn-success mt-2" style="background-color: black;color:white;border-radius:10px">Gönder</a> *@
+    </form>
+</div>
+</div>

@@ -1,0 +1,18 @@
+﻿@{
+    ViewBag.Title = "KayitOl";
+    Layout = "~/Views/Shared/_Layout.cshtml";
+}
+
+<div class="d-flex justify-content-center align-items-center w-100 kayit-panel ">
+    <div class="card kayitol-card w-50 mb-5 ">
+        <form class="form-group d-flex flex-column justify-content-center align-items-center">
+            <h1 class="kayit-baslik mt-5 p-4" style="color:#fff;font-family:'Times New Roman';font-style:italic;font-size:55px">KAYIT OL</h1>
+            <input class="form-control form-control-sm w-50 mb-3 mt-5 " type="text" placeholder="Kullanıcı Adı" />
+            <input class="form-control form-control-sm w-50 mb-3" type="email" placeholder="Email" />
+            <input class="form-control form-control-sm w-50 mb-1" type="password" placeholder="Şifre" />
+            <button type="button" class="btn adminkayitolbtn btn-primary mt-5" style="background-color: #fff; border-color: #fff; color: #02283F">Kayıt Ol</button>
+            <a href="/AdminGirisYap" class="btn hesabinizvarmi btn-lg btn-primary mt-1" style="background-color: #0D0C22 !important; border-color: #0D0C22!important;font-size:small">Zaten Hesabınız Var mı?</a>
+        </form>
+    </div>
+</div>
+

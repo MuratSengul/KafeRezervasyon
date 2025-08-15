@@ -1,0 +1,22 @@
+﻿
+@{
+    ViewBag.Title = "AdminGirisYap";
+    Layout = "~/Views/Shared/_Layout.cshtml";
+}
+
+
+
+<div class="d-flex justify-content-center align-items-center w-100 admin-panel ">
+    <img class="admingirisfoto" src="~/images/admingirisfoto.png" />
+    <div class="card admin-card w-30 mb-5 ">
+        
+        <h1 class="adminbaslik mt-3" style="color:#fff;font-family:'Times New Roman';font-style:italic;font-size:55px; margin-left:90px;">Admin Giriş</h1>
+        <form class="form-group d-flex flex-column justify-content-center align-items-center" action="admingiris" method="post" >      
+         <input class="form-control form-control-sm w-50 mb-3 mt-5 " type="text" placeholder="Kullanıcı Adı" name="username" />
+         <input class="form-control form-control-sm w-50 mb-1" type="password" placeholder="Şifre" name="password"/>
+          <a id="sifremiunuttumbtn" href="/SifremiUnuttum" class="btn btn-lg btn-primary mt-1" 
+          style="background-color: #0D0C22 !important; border-color: #0D0C22!important;font-size:small">Şifremi Unuttum</a>
+            <input class="mt-5 " style="background-color:#02283F; color:white; border-color:black" type="submit" />   
+    </form>
+    </div>
+</div>

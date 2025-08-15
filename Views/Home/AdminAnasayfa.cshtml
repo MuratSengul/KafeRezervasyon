@@ -1,0 +1,69 @@
+﻿@using KAFEREZERVASYON.Models
+@using KAFEREZERVASYON.Models.Siniflar;
+
+
+
+@{
+    ViewBag.Title = "AdminAnaSayfa";
+    Layout = "~/Views/Shared/_Layout.cshtml";
+}
+
+
+<h2 class="d-flex justify-content-center align-items-center" style="font-size: 50px; font-family: 'Times New Roman'; font-style: italic; color: #000 ">REZERVASYONLAR</h2>
+<div class="rezervasyontable">
+    <table id="table1" class="table">
+        <thead class="thead-dark">
+            <tr>
+                <th scope="col">ID</th>
+                <th scope="col">Adı</th>
+                <th scope="col">Soyadı</th>
+                <th scope="col">Email</th>
+                <th scope="col">Telefon</th>
+                <th scope="col">Rezervasyon Türü</th>
+                <th scope="col">Ek Talep</th>
+                <th scope="col">Kişi Sayısı</th>
+                <th scope="col">Tarih</th>
+                <th scope="col">Saat</th>
+                <th>Sil</th>
+                <th>Güncelle</th>
+            </tr>
+        </thead>
+        <tbody>
+            @if (Model != null && Model.Rezervasyons!=null)
+            {
+
+                @foreach (Rezervasyon x in Model.Rezervasyons)
+                {
+            <tr>  
+                <td>@x.Id</td>
+                <td>@x.MusteriAd</td>
+                <td>@x.MusteriSoyad</td>
+                <td>@x.MusteriEmail</td>
+                <td>@x.MusteriTelefon</td>
+                <td>@x.RezervasyonTuru</td>
+                <td>@x.EkTalep</td>
+                <td>@x.kisiSayisi</td>
+                <td>@x.Tarih</td>
+                <td>@x.Saat</td>
+                @* <td><a href="/Sil/@x.Id" class="btn btn-danger">Sil</a></td>
+                <td><a href="/Guncelle/@x.Id" class="btn btn-success">Güncelle</a></td> *@
+                <td>
+                    <form action="rezsil" method="post" class="btn btn-danger">
+                        <input type="hidden" name="rezid" value="@x.Id">
+                        <button class="btn btn-danger"type="submit">Sil</button>
+                    </form>
+                </td>
+                        <td>
+                            <form action="guncelle" class="btn btn-danger">
+                                <input type="hidden" name="rezid" value="@x.Id">
+                                <button class="btn btn-danger" type="submit">Güncelle</button>
+                            </form>
+                        </td>
+
+            </tr>
+                }
+
+                }
+        </tbody>
+    </table>
+</div>

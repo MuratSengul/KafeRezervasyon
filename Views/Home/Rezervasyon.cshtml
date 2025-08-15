@@ -1,0 +1,78 @@
+﻿
+
+@{
+    ViewBag.Title = "Rezervasyon";
+    Layout = "~/Views/Shared/_Layout.cshtml";
+}
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/habibmhamadi/multi-select-tag/dist/css/multi-select-tag.css">
+<div class="d-flex justify-content-center align-items-center w-100 reservasion-panel ">
+    <div class="card reservasion-card p-1 w-60 ">
+
+        <h2 class="d-flex justify-content-center align-items-center rezervasyon-baslik p-2 mb-2 mt-4">
+            REZERVASYON FORMU
+            <img class="fincanresmi mt-3" src="~/images/fincanresmi.png" />
+            <img class="fincanresmi2 mt-3 blockquote-reverse" src="~/images/fincanresmi2.png" />
+        </h2>
+
+        <form class="form-group d-flex flex-column justify-content-center align-items-center" action="kayitislemi"method="post">
+        <input class="form-control form-control-sm w-50 mb-3 " type="text" placeholder="İsim" name="isim"/>
+        <input class="form-control form-control-sm w-50 mb-3" type="text" placeholder="Soyisim" name="soyisim"/>
+        <input class="form-control form-control-sm w-50 mb-3" type="text" placeholder="Email" name="email"/>
+        <input class="form-control form-control-sm w-50 mb-3" type="tel" placeholder="Telefon Numarası" name="tel" />
+        <select class="form-control form-control-sm w-50 mb-3" placeholder="Rezervasyon Türü" name="rezturu">
+        <option disabled selected hidden>Rezervasyon Türünü Seçiniz</option>
+        <option value="Standart">Standart Rezervasyon</option>
+        <option value="İş Yemeği">İş Yemeği Rezervasyonu</option>
+        <option value="Doğum Günü">Doğum Günü Rezervasyonu</option>
+        <option value="Evlilik Teklifi">Evlilik Teklifi Rezervasyonu</option>
+        </select>
+
+         <div class="w-50 ">
+        <select  class="mb-3" id="multipleSelect" name="ektalep" placeholder="Ek Talep Seçiniz" data-search="true" data-silent-initial-value-set="true">
+        <option value="Pasta">Pasta</option>
+        <option value="Palyaço">Palyaço</option>
+        <option value="Mum">Mum</option>
+        <option value="Keman">Keman</option>  </select> 
+
+
+        <select class="form-control form-control-sm w-100 " placeholder="Kişi Sayısı" name="kisisayisi">
+        <option disabled selected hidden>Kişi Sayısını Seçiniz</option>
+        <option value="1">1</option>
+        <option value="2">2</option>
+        <option value="3">3</option>
+        <option value="4">4</option>
+        <option value="5">5</option>
+        <option value="6">6</option>
+        <option value="7">7</option>
+        <option value="8">8</option>
+        <option value="9">9</option>
+        <option value="10">10+</option>
+
+        </select>
+        </div>
+        <script type="text/javascript" src="~/js/virtual-select.min.js"></script>
+
+        <script type="text/javascript">
+
+        VirtualSelect.init({
+        ele: '#multipleSelect'
+        });
+        </script>
+        @* Tarih ve Saat : <input class="form-control form-control-sm w-50 mb-3 mt-3" type="datetime-local" name="bdaytime" /> *@
+        <input class="form-control form-control-sm w-50 mb-3 mt-3" type="date" placeholder="Tarih"  name="tarih"/>
+        <input class="form-control form-control-sm w-50 mb-4" type="time" placeholder="Saat" name="saat"/>
+        <button data-toggle="modal" data-target="#Modal1" type="submit" class="btn btn-primary" style="background-color: #E1DFD9; border-color: #E1DFD9; color: black ">Kaydet</button>
+
+        <div class="modal" id="Modal1">
+        <div class="modal-dialog">
+        <div class="modal-content" style="background-color:#000!important;border-bottom-color:#000!important; margin-left:380px!important">
+        <div class="modal-header">
+        <h5 class="modal-title" style="font-size:15px;font-family:'Times New Roman', Times, serif;font-style:italic;margin-left:80px;color:white">Rezervasyonunuz başarılı bir şekilde oluşturulmuştur.</h5>
+        </div>
+        </div>
+        </div>
+        </div>
+        </form> 
+
+    </div>
+</div>

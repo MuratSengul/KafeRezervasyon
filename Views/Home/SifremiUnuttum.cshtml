@@ -1,0 +1,26 @@
+﻿@{
+    ViewBag.Title = "SifremiUnuttum";
+    Layout = "~/Views/Shared/_Layout.cshtml";
+}
+
+<div class="d-flex justify-content-center align-items-center w-100 sifremiunuttum-panel ">
+    <div id ="back">
+        @if (ViewBag.Succes!=null){
+    <h5 class="text-success">@ViewBag.Succes</h5>
+    }
+        @if (ViewBag.Error != null)
+        {
+            <h5 class="text-danger">@ViewBag.Error</h5>
+        }
+    </div> 
+    <div class="card sifremiunuttum-card w-50 mb-5 ">
+        <form class="form-group d-flex flex-column justify-content-center align-items-center" method="post">
+            <h1 class="sifremiunuttum-baslik mt-5 p-3" style="color:#fff;font-family:'Times New Roman';font-style:italic;font-size:55px">Şifremi Unuttum</h1>
+            <input class="form-control sifremiunuttumemail form-control-sm w-50 mt-5 mb-3" type="email" placeholder="Email" name="AdminEmail" />   
+            <input type="submit" class=" gönderbtn btn-primary" style="background-color:#02283F; color:white; border-color:black"></>
+
+        </form>
+    </div>
+</div>
+
+
